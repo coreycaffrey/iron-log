@@ -1455,3 +1455,1063 @@ input:focus, select:focus {
   outline: none;
   border-color: var(--accent);
 }
+
+/* ============================================
+   DASHBOARD PAGE
+   ============================================ */
+
+.dashboard-page {
+  padding-top: 16px;
+}
+
+.dash-header {
+  margin-bottom: 20px;
+}
+
+.dash-date {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--accent);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.dash-title {
+  font-size: 32px;
+  font-weight: 900;
+  letter-spacing: -0.03em;
+  margin-top: 2px;
+}
+
+.dash-card {
+  padding: 16px;
+  background: var(--surface-1);
+  border-radius: var(--radius);
+  border: 1px solid var(--border);
+  margin-bottom: 10px;
+  cursor: pointer;
+  transition: border-color 0.15s;
+}
+
+.dash-card:active {
+  border-color: rgba(255, 255, 255, 0.15);
+}
+
+.dash-card-label {
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--text-secondary);
+  margin-bottom: 8px;
+}
+
+/* Weight card */
+.dash-weight-row {
+  display: flex;
+  align-items: baseline;
+  gap: 4px;
+}
+
+.dash-weight-value {
+  font-size: 36px;
+  font-weight: 900;
+  letter-spacing: -0.03em;
+}
+
+.dash-weight-unit {
+  font-size: 16px;
+  color: var(--text-secondary);
+  font-weight: 600;
+}
+
+.dash-trend {
+  font-size: 14px;
+  font-weight: 700;
+  margin-left: 8px;
+  padding: 2px 8px;
+  border-radius: 6px;
+}
+
+.dash-trend.down {
+  color: var(--success);
+  background: rgba(34, 197, 94, 0.12);
+}
+
+.dash-trend.up {
+  color: var(--danger);
+  background: rgba(239, 68, 68, 0.12);
+}
+
+.dash-weight-avg {
+  font-size: 13px;
+  color: var(--text-secondary);
+  margin-top: 4px;
+}
+
+/* Calories card */
+.dash-cal-row {
+  display: flex;
+  align-items: baseline;
+  gap: 6px;
+  margin-bottom: 10px;
+}
+
+.dash-cal-value {
+  font-size: 32px;
+  font-weight: 900;
+  letter-spacing: -0.02em;
+}
+
+.dash-cal-target {
+  font-size: 16px;
+  color: var(--text-secondary);
+  font-weight: 600;
+}
+
+.dash-macro-bars {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.dash-macro {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.dash-macro-bar-bg {
+  flex: 1;
+  height: 6px;
+  background: var(--surface-3);
+  border-radius: 3px;
+  overflow: hidden;
+}
+
+.dash-macro-bar-fill {
+  height: 100%;
+  border-radius: 3px;
+  transition: width 0.4s ease;
+}
+
+.dash-macro-bar-fill.protein { background: #22c55e; }
+.dash-macro-bar-fill.carbs { background: #3b82f6; }
+.dash-macro-bar-fill.fat { background: #f59e0b; }
+
+.dash-macro-label {
+  font-size: 12px;
+  color: var(--text-secondary);
+  font-weight: 600;
+  min-width: 48px;
+  font-variant-numeric: tabular-nums;
+}
+
+/* Peptide card */
+.dash-peptide-empty {
+  font-size: 14px;
+  color: var(--text-secondary);
+}
+
+.dash-peptide-list {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.dash-peptide-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.dash-peptide-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.dash-peptide-dot.taken { background: var(--success); }
+.dash-peptide-dot.due { background: var(--accent); }
+
+.dash-peptide-name {
+  flex: 1;
+  font-weight: 600;
+}
+
+.dash-peptide-timing {
+  font-size: 12px;
+  color: var(--text-secondary);
+}
+
+.dash-peptide-item.taken .dash-peptide-name {
+  color: var(--text-secondary);
+  text-decoration: line-through;
+}
+
+/* Training card */
+.dash-train-done {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--success);
+  font-weight: 700;
+  font-size: 15px;
+}
+
+.dash-train-today {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.dash-train-label {
+  font-size: 18px;
+  font-weight: 800;
+}
+
+.dash-train-desc {
+  font-size: 13px;
+  color: var(--text-secondary);
+}
+
+/* Weekly strip */
+.dash-week-strip {
+  padding: 16px;
+  background: var(--surface-1);
+  border-radius: var(--radius);
+  border: 1px solid var(--border);
+  margin-bottom: 10px;
+}
+
+.dash-week-days {
+  display: flex;
+  justify-content: space-between;
+}
+
+.dash-week-day {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  flex: 1;
+}
+
+.dash-week-day.today {
+  color: var(--accent);
+}
+
+.dash-week-day-label {
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  color: var(--text-secondary);
+}
+
+.dash-week-day.today .dash-week-day-label {
+  color: var(--accent);
+}
+
+.dash-week-day-icon {
+  width: 28px;
+  height: 28px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+}
+
+.dash-week-day.today .dash-week-day-icon {
+  background: var(--accent-dim);
+}
+
+.dash-week-day-empty {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--surface-3);
+}
+
+/* ============================================
+   FOOD LOG PAGE
+   ============================================ */
+
+.food-date-nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 16px;
+}
+
+.food-date-label {
+  font-size: 16px;
+  font-weight: 700;
+}
+
+.food-summary {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 16px;
+  background: var(--surface-1);
+  border-radius: var(--radius);
+  border: 1px solid var(--border);
+  margin-bottom: 16px;
+}
+
+.food-cal-ring {
+  position: relative;
+  width: 80px;
+  height: 80px;
+  flex-shrink: 0;
+}
+
+.food-cal-center {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.food-cal-num {
+  font-size: 18px;
+  font-weight: 800;
+  font-variant-numeric: tabular-nums;
+}
+
+.food-cal-label {
+  font-size: 10px;
+  color: var(--text-tertiary);
+}
+
+.food-macros {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.food-macro-item {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.food-macro-bar-bg {
+  height: 6px;
+  background: var(--surface-3);
+  border-radius: 3px;
+  overflow: hidden;
+}
+
+.food-macro-bar {
+  height: 100%;
+  border-radius: 3px;
+  transition: width 0.4s ease;
+}
+
+.food-macro-bar.protein { background: #22c55e; }
+.food-macro-bar.carbs { background: #3b82f6; }
+.food-macro-bar.fat { background: #f59e0b; }
+
+.food-macro-text {
+  font-size: 12px;
+  color: var(--text-secondary);
+  font-variant-numeric: tabular-nums;
+}
+
+.food-macro-text b {
+  color: var(--text-primary);
+  font-weight: 700;
+}
+
+/* Food input */
+.food-input-area {
+  margin-bottom: 16px;
+}
+
+.food-input-row {
+  display: flex;
+  gap: 8px;
+}
+
+.food-input {
+  flex: 1;
+  padding: 14px 16px;
+  background: var(--surface-1);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  color: var(--text-primary);
+  font-size: 15px;
+  font-family: inherit;
+}
+
+.food-input::placeholder {
+  color: var(--text-tertiary);
+}
+
+.food-submit-btn {
+  width: 52px;
+  height: 52px;
+  background: var(--accent);
+  border: none;
+  border-radius: var(--radius);
+  color: #000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+.food-submit-btn:disabled {
+  opacity: 0.4;
+}
+
+.food-spinner {
+  width: 20px;
+  height: 20px;
+  border: 2px solid rgba(0, 0, 0, 0.2);
+  border-top-color: #000;
+  border-radius: 50%;
+  animation: spin 0.6s linear infinite;
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+/* Food estimate preview */
+.food-estimate {
+  padding: 16px;
+  background: var(--surface-1);
+  border: 1px solid var(--accent);
+  border-radius: var(--radius);
+  margin-bottom: 16px;
+}
+
+.food-estimate-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 12px;
+}
+
+.food-estimate-desc {
+  font-size: 15px;
+  font-weight: 600;
+  flex: 1;
+}
+
+.food-estimate-close {
+  background: none;
+  border: none;
+  color: var(--text-secondary);
+  cursor: pointer;
+  padding: 4px;
+}
+
+.food-estimate-macros {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+.food-est-macro {
+  text-align: center;
+  font-size: 12px;
+  color: var(--text-secondary);
+}
+
+.food-est-num {
+  display: block;
+  font-size: 20px;
+  font-weight: 800;
+  color: var(--text-primary);
+}
+
+.food-estimate-items {
+  border-top: 1px solid var(--border);
+  padding-top: 8px;
+  margin-bottom: 12px;
+}
+
+.food-est-item {
+  display: flex;
+  justify-content: space-between;
+  font-size: 13px;
+  padding: 4px 0;
+  color: var(--text-secondary);
+}
+
+.food-est-item-cal {
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+}
+
+.food-confirm-btn {
+  width: 100%;
+  padding: 14px;
+  background: var(--accent);
+  color: #000;
+  border: none;
+  border-radius: var(--radius);
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+/* Food timeline */
+.food-entry {
+  padding: 14px 16px;
+  background: var(--surface-1);
+  border-radius: var(--radius);
+  border: 1px solid var(--border);
+  margin-bottom: 8px;
+  cursor: pointer;
+  transition: border-color 0.15s;
+}
+
+.food-entry:active {
+  border-color: rgba(255, 255, 255, 0.15);
+}
+
+.food-entry-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 4px;
+}
+
+.food-entry-info {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.food-entry-time {
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--text-tertiary);
+  text-transform: uppercase;
+}
+
+.food-entry-desc {
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.food-entry-cal {
+  font-size: 16px;
+  font-weight: 800;
+  font-variant-numeric: tabular-nums;
+  color: var(--accent);
+}
+
+.food-entry-macros {
+  display: flex;
+  gap: 12px;
+  font-size: 12px;
+  color: var(--text-secondary);
+  font-variant-numeric: tabular-nums;
+}
+
+.food-delete-btn {
+  margin-top: 10px;
+  width: 100%;
+  padding: 10px;
+  background: rgba(239, 68, 68, 0.1);
+  border: 1px solid rgba(239, 68, 68, 0.2);
+  border-radius: var(--radius-sm);
+  color: var(--danger);
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+/* ============================================
+   PEPTIDE PAGE
+   ============================================ */
+
+.pep-timing-group {
+  margin-bottom: 20px;
+}
+
+.pep-timing-label {
+  font-size: 13px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--accent);
+  margin-bottom: 8px;
+}
+
+.pep-timing-label.pep-off {
+  color: var(--text-tertiary);
+}
+
+.pep-card {
+  padding: 14px 16px;
+  background: var(--surface-1);
+  border-radius: var(--radius);
+  border: 1px solid var(--border);
+  margin-bottom: 6px;
+  cursor: pointer;
+  transition: border-color 0.2s, background 0.2s;
+  overflow: hidden;
+}
+
+.pep-card.taken {
+  background: rgba(34, 197, 94, 0.04);
+  border-color: rgba(34, 197, 94, 0.15);
+}
+
+.pep-card.due {
+  border-color: rgba(232, 147, 42, 0.2);
+}
+
+.pep-card.off {
+  opacity: 0.5;
+}
+
+.pep-card-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.pep-check {
+  width: 38px;
+  height: 38px;
+  border-radius: 10px;
+  border: 2px solid var(--border);
+  background: transparent;
+  color: var(--text-tertiary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all 0.2s;
+  flex-shrink: 0;
+}
+
+.pep-check.done {
+  background: var(--success);
+  border-color: var(--success);
+  color: #fff;
+}
+
+.pep-check.off-day {
+  border: none;
+}
+
+.pep-check-empty {
+  width: 18px;
+  height: 18px;
+  border: 2px solid var(--text-tertiary);
+  border-radius: 5px;
+}
+
+.pep-check-empty.off {
+  border-color: var(--surface-3);
+}
+
+.pep-card-info {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.pep-card-name {
+  font-size: 15px;
+  font-weight: 700;
+}
+
+.pep-card-name.off {
+  color: var(--text-secondary);
+}
+
+.pep-card-dosage {
+  font-size: 13px;
+  color: var(--text-secondary);
+}
+
+.pep-card-time {
+  font-size: 12px;
+  color: var(--text-tertiary);
+  font-variant-numeric: tabular-nums;
+}
+
+.pep-card-details {
+  margin-top: 12px;
+  padding-top: 12px;
+  border-top: 1px solid var(--border);
+  overflow: hidden;
+}
+
+.pep-detail-row {
+  display: flex;
+  justify-content: space-between;
+  font-size: 13px;
+  padding: 4px 0;
+}
+
+.pep-detail-label {
+  color: var(--text-secondary);
+  font-weight: 600;
+}
+
+.pep-detail-notes {
+  font-size: 13px;
+  color: var(--text-secondary);
+  margin-top: 8px;
+  padding: 8px 12px;
+  background: var(--surface-2);
+  border-radius: var(--radius-sm);
+}
+
+.pep-cycle-info {
+  margin-top: 8px;
+}
+
+.pep-cycle-strip {
+  display: flex;
+  gap: 4px;
+  margin-top: 6px;
+}
+
+.pep-cycle-day {
+  width: 28px;
+  height: 28px;
+  border-radius: 6px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.pep-cycle-day.on {
+  background: rgba(34, 197, 94, 0.12);
+  color: var(--success);
+}
+
+.pep-cycle-day.off {
+  background: var(--surface-2);
+  color: var(--text-tertiary);
+}
+
+.pep-cycle-day.current {
+  border: 2px solid var(--accent);
+}
+
+/* All protocols section */
+.pep-all-section {
+  margin-top: 8px;
+}
+
+.pep-protocol-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 0;
+  border-bottom: 1px solid var(--border);
+}
+
+.pep-protocol-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--surface-3);
+  flex-shrink: 0;
+}
+
+.pep-protocol-dot.active {
+  background: var(--success);
+}
+
+.pep-protocol-info {
+  flex: 1;
+}
+
+.pep-protocol-name {
+  font-size: 14px;
+  font-weight: 600;
+  display: block;
+}
+
+.pep-protocol-freq {
+  font-size: 12px;
+  color: var(--text-secondary);
+  display: block;
+}
+
+.pep-protocol-status {
+  font-size: 12px;
+  font-weight: 600;
+  padding: 3px 8px;
+  border-radius: 6px;
+  background: var(--surface-2);
+  color: var(--text-tertiary);
+}
+
+.pep-protocol-status.active {
+  background: rgba(34, 197, 94, 0.12);
+  color: var(--success);
+}
+
+/* ============================================
+   PROGRESS PAGE - WEIGHT TAB
+   ============================================ */
+
+.progress-tabs {
+  display: flex;
+  gap: 6px;
+  margin-bottom: 20px;
+}
+
+.progress-tab {
+  flex: 1;
+  padding: 10px;
+  background: var(--surface-1);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  color: var(--text-secondary);
+  font-size: 14px;
+  font-weight: 700;
+  text-align: center;
+  cursor: pointer;
+  transition: all 0.15s;
+}
+
+.progress-tab.active {
+  border-color: var(--accent);
+  color: var(--accent);
+  background: var(--accent-dim);
+}
+
+.wt-current-card {
+  padding: 20px;
+  background: var(--surface-1);
+  border-radius: var(--radius);
+  border: 1px solid var(--border);
+  margin-bottom: 12px;
+}
+
+.wt-current-row {
+  display: flex;
+  justify-content: space-between;
+}
+
+.wt-current-label {
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--text-secondary);
+  margin-bottom: 4px;
+}
+
+.wt-current-value {
+  font-size: 36px;
+  font-weight: 900;
+  letter-spacing: -0.03em;
+}
+
+.wt-avg-value {
+  font-size: 24px;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+}
+
+.wt-unit {
+  font-size: 14px;
+  color: var(--text-secondary);
+  font-weight: 600;
+}
+
+.wt-goal {
+  margin-top: 10px;
+  padding-top: 10px;
+  border-top: 1px solid var(--border);
+  font-size: 13px;
+  color: var(--text-secondary);
+}
+
+.wt-log-btn {
+  width: 100%;
+  padding: 14px;
+  background: var(--surface-1);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  color: var(--accent);
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+  margin-bottom: 12px;
+}
+
+.wt-input-card {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 12px;
+  overflow: hidden;
+}
+
+.wt-input {
+  flex: 1;
+  padding: 14px 16px;
+  background: var(--surface-1);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  color: var(--text-primary);
+  font-size: 20px;
+  font-weight: 700;
+  font-family: inherit;
+  font-variant-numeric: tabular-nums;
+}
+
+.wt-input::placeholder {
+  color: var(--text-tertiary);
+  font-weight: 500;
+}
+
+.wt-save-btn {
+  padding: 14px 24px;
+  background: var(--accent);
+  color: #000;
+  border: none;
+  border-radius: var(--radius);
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.wt-range-toggle {
+  display: flex;
+  gap: 6px;
+  margin-bottom: 12px;
+}
+
+.wt-range-toggle button {
+  flex: 1;
+  padding: 8px;
+  background: var(--surface-1);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  color: var(--text-secondary);
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.wt-range-toggle button.active {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+.wt-recent {
+  margin-top: 8px;
+}
+
+.wt-entry {
+  display: flex;
+  justify-content: space-between;
+  padding: 10px 0;
+  border-bottom: 1px solid var(--border);
+  font-size: 14px;
+}
+
+.wt-entry-date {
+  color: var(--text-secondary);
+}
+
+.wt-entry-val {
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+
+/* ============================================
+   RIDES SUMMARY (Progress > Rides tab)
+   ============================================ */
+
+.ride-summary-card {
+  padding: 16px;
+  background: var(--surface-1);
+  border-radius: var(--radius);
+  border: 1px solid var(--border);
+  margin-bottom: 16px;
+}
+
+.ride-summary-title {
+  font-size: 14px;
+  font-weight: 700;
+  margin-bottom: 12px;
+}
+
+.ride-check-row {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+.ride-check-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+  color: var(--text-secondary);
+}
+
+.ride-check-item.done {
+  color: var(--success);
+}
+
+.ride-check-icon {
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  border: 2px solid var(--surface-3);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 11px;
+  font-weight: 700;
+  flex-shrink: 0;
+}
+
+.ride-check-item.done .ride-check-icon {
+  border-color: var(--success);
+  background: rgba(34, 197, 94, 0.12);
+  color: var(--success);
+}
+
+.ride-z2-bar-bg {
+  height: 8px;
+  background: var(--surface-3);
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.ride-z2-bar-fill {
+  height: 100%;
+  background: var(--success);
+  border-radius: 4px;
+  transition: width 0.4s ease;
+}
+
+/* ============================================
+   CONDITIONING PAGE ADDITIONS
+   ============================================ */
+
+.type-btn.fun {
+  --type-color: #6366f1;
+}
